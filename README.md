@@ -58,6 +58,7 @@
 - [Sandbox Physics](https://sandboxphysics.com/) – Browser-based physics experiments with adjustable parameters and explanations in English and Chinese.
 - [VistaMath](https://vistamath.com/) – Interactive graphing calculator for functions, inequalities and polar curves, with live sliders
 - [EduBeam](https://www.edubeam.app/) – Free, open-source structural mechanics in the browser: draw a beam, frame or truss and watch its reactions, moment and shear diagrams update as you edit
+- [How common is your birthday?](https://sternzeichenrechner.de/daten/geburtstage-deutschland) - Look up any birthday and see how often it occurs among births in Germany, with rank and distance from the mean (in German)
 
 ## Web Development
 
