@@ -59,6 +59,7 @@
 - [VistaMath](https://vistamath.com/) – Interactive graphing calculator for functions, inequalities and polar curves, with live sliders
 - [EduBeam](https://www.edubeam.app/) – Free, open-source structural mechanics in the browser: draw a beam, frame or truss and watch its reactions, moment and shear diagrams update as you edit
 - [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) – Free interactive bridge-building physics simulation in the browser with timber, rope, iron and steel, live stress colours, slow-motion break replay, 60 railway levels, a sandbox and a level editor (no sign-up required)
+- [HTML Concept Labs](https://goolw374-arch.github.io/html-concept-labs/) – Open-source collection of single-file, offline-ready HTML interactive experiments for abstract concepts (starting with an 8-lab convex optimization series); free, MIT-licensed, no sign-up.
 
 ## Web Development
 
