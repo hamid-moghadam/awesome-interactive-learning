@@ -1,105 +1,54 @@
-# Awesome Interactive Learning [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+A curated list of free interactive learning tools and interactive explanations.
 
-> A curated list of high-quality **interactive** learning platforms, visualizations, labs, and hands-on courses.
+# Tools
+ - [OpenVIM](https://www.openvim.com/)
+   > VIM Tutorial
+ - [Regex101](https://regex101.com)
+   > Regex Explainer
+ - [Git Branching](https://learngitbranching.js.org/)
+   > Git Tutorial
 
-## Contents
+ 
+# Programming / System Engineering
+ - [Kernel Map](https://makelinux.github.io/kernel/map/)
+   > Map of the linux Kernel with its components and interaction
+ - [SQLBolt](https://news.ycombinator.com/item?id=27842067)
+   > SQL Tutorial
+ - [learnpython.org](https://www.learnpython.org/)  
+   > Learn python
+ - [TryClojure](https://tryclojure.org/)
+   > Clojure Tutorial\
+ - [Memory Allocation](https://samwho.dev/memory-allocation/)
+   > Explanation of Malloc
 
-- [Networking & Internet](#networking--internet)
-- [Operating Systems & Systems](#operating-systems--systems)
-- [Git & Version Control](#git--version-control)
-- [Containers & Docker](#containers--docker)
-- [Mathematics & Visualizations](#mathematics--visualizations)
-- [Web Development](#web-development)
-- [Security, CTF & Cryptography](#security-ctf--cryptography)
-- [Command Line & Shell](#command-line--shell)
-- [Machine Learning & AI](#machine-learning--ai)
-- [Other Great Resources](#other-great-resources)
+ - [Javascript](https://javascript.info/)
+   > eww
 
----
+# Electronics
+ - [Ultimate Electronis Book](https://ultimateelectronicsbook.com)
+   > Electronics Basics with interactive circuit examples
+   
+# AI
+ - [https://bbycroft.net/llm](https://bbycroft.net/llm)
+    > Visualized LLM 
+    
+ - [https://adamharley.com/nn_vis/cnn/3d.html](https://adamharley.com/nn_vis/cnn/3d.html)
+    > 3D Convolutional Neural Network
 
-## Networking & Internet
+# Internet / Web Technologies
+ - [TLS fetching](https://subtls.pages.dev/)
+    > Step by step explanation of TLS by showing the trace of fetching the same page
+ - [Loadbalancing](https://samwho.dev/load-balancing/)
+    > Easy to complex explanation of loadbalancing
 
-- [How DNS Works](https://howdns.works/) – Beautiful interactive explanation of DNS
-- [How HTTPS Works](https://howhttps.works/) – Interactive HTTPS deep dive
-- [How DNSSEC Works](https://howdnssec.works/) – Interactive DNSSEC explanation
-- [200ms – The Node Book](https://200ms.thenodebook.com/) – Interactive networking concepts
-- [A /24 has 256 addresses](https://artigram.cafeboon.com/p/5yv5j2z) - Interactive subnet lesson: drag the prefix, guess how many addresses you really get, then plan a whole network by hosts needed
+# Math
+  - [Immersive Linear Algebra](http://immersivemath.com/ila/index.html)
+    > Explanation of linear algebra concepts like vectors and matrices
+  - [Interactive Fourier](https://www.jezzamon.com/fourier/)
+    > Introduction to Fourier Transformation
+  - [HTML Concept Labs](https://goolw374-arch.github.io/html-concept-labs/)
+    > Single-file interactive HTML experiments for abstract concepts — 8 convex-optimization labs (convex sets, convex functions, gradient descent), open source and offline-ready
 
-## Operating Systems & Systems
-
-- [Writing an OS in Rust](https://os.phil-opp.com) – Excellent series that builds a real OS
-- [The Deadlock Empire](https://deadlockempire.github.io/) – Interactive concurrency & deadlock puzzles
-- [PGSimCity](https://nikolays.github.io/PGSimCity/) – Process scheduling simulator
-
-## Git & Version Control
-
-- [Learn Git Branching](https://learngitbranching.js.org/) – The classic interactive Git tutorial
-- [Oh My Git!](https://ohmygit.org/) – Beautiful visual Git learning game
-- [Git by Bit](https://gitbybit.com/) – Interactive Git lessons
-
-## Containers & Docker
-
-- [Play with Docker Training](https://training.play-with-docker.com/) – Official interactive Docker labs
-- [iximiuz Labs](https://labs.iximiuz.com/) – Excellent container & Kubernetes playgrounds
-
-## Mathematics & Visualizations
-
-- [AI University](https://b1n9ui.github.io/ai-university/en/) – Free, AI-authored open mathematics textbooks with adjustable diagrams, rotatable 3D figures, worked examples and solved exercises, in English and Chinese.
-- [Math is Fun](https://www.mathsisfun.com/) – Clear interactive math explanations
-- [Seeing Theory](https://seeing-theory.brown.edu/) – Visual introduction to probability and statistics
-- [Immersive Math](https://immersivemath.com/) – Interactive linear algebra
-- [AlgoViz](https://www.algoviz.xyz/) – Algorithm visualizations
-- [3D Solar System Simulator](https://www.3dsolarsystem.net/) – Interactive 3D solar system you can orbit, with compressed and true-scale views and first-person trips to the Moon and Mars
-- [Space Atlas](https://saramjh.github.io/space_atlas_student/) – Free interactive visual models of Moon phases, Earth seasons, and cosmic scale with teacher-friendly explanation prompts
-- [OpenAha](https://openaha.org/) – Free, open-source interactive math and science courses built from hands-on puzzles and simulations
-- [Laplace's Mini World](https://world.lapla.si/en/) – Free interactive 3D science models (jet engines, chip lithography, telescopes, AI) you can turn, run and take apart, in English and Chinese
-- [Scivra](https://www.scivra.com/) – Interactive 3D science labs for high school physics, chemistry and biology, right in the browser
-- [carboncarbon.bond](https://carboncarbon.bond/) – Free organic chemistry lessons with 3D molecule models you can turn and a quick check after each section
-- [Sandbox Physics](https://sandboxphysics.com/) – Browser-based physics experiments with adjustable parameters and explanations in English and Chinese.
-- [VistaMath](https://vistamath.com/) – Interactive graphing calculator for functions, inequalities and polar curves, with live sliders
-- [EduBeam](https://www.edubeam.app/) – Free, open-source structural mechanics in the browser: draw a beam, frame or truss and watch its reactions, moment and shear diagrams update as you edit
-- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) – Free interactive bridge-building physics simulation in the browser with timber, rope, iron and steel, live stress colours, slow-motion break replay, 60 railway levels, a sandbox and a level editor (no sign-up required)
-- [HTML Concept Labs](https://goolw374-arch.github.io/html-concept-labs/) – Open-source collection of single-file, offline-ready HTML interactive experiments for abstract concepts (starting with an 8-lab convex optimization series); free, MIT-licensed, no sign-up.
-
-## Web Development
-
-- [Frontend Mentor](https://www.frontendmentor.io/) – Real-world frontend challenges
-- [CSS Grid Garden](https://cssgridgarden.com/) – Learn CSS Grid by growing a garden
-- [CryptoZombies](https://cryptozombies.io/) – Learn Solidity + frontend by building a game
-
-## Security, CTF & Cryptography
-
-- [OverTheWire Wargames](https://overthewire.org/wargames/) – Classic progressive security challenges
-- [pwn.college](https://pwn.college/) – University-style interactive security education
-- [CryptoHack](https://cryptohack.org/) – Interactive cryptography challenges
-- [Click Deeper](https://clickdeeper.com/) – Interactive privacy & tracking exploration
-
-## Command Line & Shell
-
-- [CMD Challenge](https://cmdchallenge.com/) – Practice Linux command line
-- [RegexOne](https://regexone.com/) – Interactive regular expressions tutorial
-- [Unix From Zero](https://aaryanbindage.github.io/UnixFromZero/) – 17 hands-on Unix command-line lessons, each with a practice shell in the browser, from pipes and permissions to sed, awk and vim
-
-## Machine Learning & AI
-
-- [Machine Learning 101](https://machinelearning101.com) – Free browser-based platform for learning ML algorithms by adjusting parameters and watching training run live
-- [Neuron Lab](https://aaryanbindage.github.io/Neuron-Lab/) – Beginner introduction to neural networks where you tweak weights, biases and activations and watch the math update live
-
-## Other Great Resources
-
-- [formulastreak](https://formulastreak.com/learn) – Excel and Google Sheets formula lessons in a live spreadsheet in the browser, where you build each formula and every step is checked; first 9 lessons free with no account, later lessons paid.
-- [Pure Cube](https://rubik33.xyz) – Free interactive 3D tutorial that teaches the whole 3x3 cube with only 4 formulas, in 5 languages, plus solver, timer and patterns tools.
-- [SheetTutor](https://sheettutor.top/) – Free Excel formula practice with editable spreadsheets, answer checks and downloadable workbooks; no account required.
-- [soclever](https://soclever.io/) – AI tutor that turns any topic into a short course with five-minute lessons, practice questions, comics and podcast versions; freemium.
-- [SolidCraft CAD](https://solidcraftcad.com/solidcraft-tutorial) – Beginner 3D CAD tutorial with the open-source SolidCraft web app embedded in the page, so you sketch, extrude and export an STL as you read; no account required.
-- [Wizard Zines](https://wizardzines.com/) – Excellent illustrated zines (many interactive concepts)
-
----
-
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
-
-## License
-
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
+# Art
+  - [Music Theory Cheat Sheet](https://muted.io/cheat-sheet/)
+    > Cheat sheet for music theory
