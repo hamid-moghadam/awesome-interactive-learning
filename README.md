@@ -13,6 +13,7 @@
 - [Security, CTF & Cryptography](#security-ctf--cryptography)
 - [Command Line & Shell](#command-line--shell)
 - [Machine Learning & AI](#machine-learning--ai)
+- [Health & Medicine](#health--medicine)
 - [Other Great Resources](#other-great-resources)
 
 ---
@@ -83,6 +84,10 @@
 
 - [Machine Learning 101](https://machinelearning101.com) – Free browser-based platform for learning ML algorithms by adjusting parameters and watching training run live
 - [Neuron Lab](https://aaryanbindage.github.io/Neuron-Lab/) – Beginner introduction to neural networks where you tweak weights, biases and activations and watch the math update live
+
+## Health & Medicine
+
+- [Health Vietnam Clinical Tools & Quizzes](https://healthvietnam.com/en/tools) – 60 browser-private interactive clinical calculators, lab unit converters, and 52 evidence-based health quizzes with public methodology guides across 8 live languages; free educational reference with no account required.
 
 ## Other Great Resources
 
