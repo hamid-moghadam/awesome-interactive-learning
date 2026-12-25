@@ -59,6 +59,7 @@
 - [VistaMath](https://vistamath.com/) – Interactive graphing calculator for functions, inequalities and polar curves, with live sliders
 - [EduBeam](https://www.edubeam.app/) – Free, open-source structural mechanics in the browser: draw a beam, frame or truss and watch its reactions, moment and shear diagrams update as you edit
 - [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) – Free interactive bridge-building physics simulation in the browser with timber, rope, iron and steel, live stress colours, slow-motion break replay, 60 railway levels, a sandbox and a level editor (no sign-up required)
+- [itwalks servo calculator](https://abdumutalipabay0.github.io/itwalks/lab.html) – Interactive robotics simulation in the browser: pick a walking robot and up to four hobby servos, see which ones are too weak to hold it up, watch the others learn to walk, then race them on good and bad floors (simulation only, no sign-up required)
 
 ## Web Development
 
