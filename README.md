@@ -98,6 +98,7 @@
 ## Other Great Resources
 
 - [formulastreak](https://formulastreak.com/learn) – Excel and Google Sheets formula lessons in a live spreadsheet in the browser, where you build each formula and every step is checked; first 9 lessons free with no account, later lessons paid.
+- [itwalks servo calculator](https://abdumutalipabay0.github.io/itwalks/lab.html) – Interactive robotics simulation in the browser: pick a walking robot and up to four hobby servos, see which ones are too weak to hold it up, watch the others learn to walk, then race them on good and bad floors (no sign-up required)
 - [Pure Cube](https://rubik33.xyz) – Free interactive 3D tutorial that teaches the whole 3x3 cube with only 4 formulas, in 5 languages, plus solver, timer and patterns tools.
 - [SheetTutor](https://sheettutor.top/) – Free Excel formula practice with editable spreadsheets, answer checks and downloadable workbooks; no account required.
 - [Sidechair Learn](https://sidechair.io/) – Free learning guides across 40 subjects, most with a 3D model you can turn and explore.
