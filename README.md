@@ -61,14 +61,11 @@
 - [VistaMath](https://vistamath.com/) – Interactive graphing calculator for functions, inequalities and polar curves, with live sliders
 - [EduBeam](https://www.edubeam.app/) – Free, open-source structural mechanics in the browser: draw a beam, frame or truss and watch its reactions, moment and shear diagrams update as you edit
 - [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) – Free interactive bridge-building physics simulation in the browser with timber, rope, iron and steel, live stress colours, slow-motion break replay, 60 railway levels, a sandbox and a level editor (no sign-up required)
-<<<<<<< HEAD
-=======
 - [OpenFlux](https://openflux.eu/learn/power-flow-fundamentals) – Free, open-source course on how electricity networks work, with phasors that follow sliders, networks you load until the voltage collapses, and practice problems with new numbers every time
 
 ## Biology & Genetics
 
 - [CrossCalc](https://crosscalc.com/) – Interactive dihybrid cross calculator: pick two parents' genotypes and watch the gametes, 4x4 Punnett square and genotype and phenotype ratios update
->>>>>>> up/main
 
 ## Web Development
 
