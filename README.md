@@ -9,10 +9,12 @@
 - [Git & Version Control](#git--version-control)
 - [Containers & Docker](#containers--docker)
 - [Mathematics & Visualizations](#mathematics--visualizations)
+- [Biology & Genetics](#biology--genetics)
 - [Web Development](#web-development)
 - [Security, CTF & Cryptography](#security-ctf--cryptography)
 - [Command Line & Shell](#command-line--shell)
 - [Machine Learning & AI](#machine-learning--ai)
+- [Health & Medicine](#health--medicine)
 - [Other Great Resources](#other-great-resources)
 
 ---
@@ -59,7 +61,14 @@
 - [VistaMath](https://vistamath.com/) – Interactive graphing calculator for functions, inequalities and polar curves, with live sliders
 - [EduBeam](https://www.edubeam.app/) – Free, open-source structural mechanics in the browser: draw a beam, frame or truss and watch its reactions, moment and shear diagrams update as you edit
 - [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) – Free interactive bridge-building physics simulation in the browser with timber, rope, iron and steel, live stress colours, slow-motion break replay, 60 railway levels, a sandbox and a level editor (no sign-up required)
-- [itwalks servo calculator](https://abdumutalipabay0.github.io/itwalks/lab.html) – Interactive robotics simulation in the browser: pick a walking robot and up to four hobby servos, see which ones are too weak to hold it up, watch the others learn to walk, then race them on good and bad floors (simulation only, no sign-up required)
+<<<<<<< HEAD
+=======
+- [OpenFlux](https://openflux.eu/learn/power-flow-fundamentals) – Free, open-source course on how electricity networks work, with phasors that follow sliders, networks you load until the voltage collapses, and practice problems with new numbers every time
+
+## Biology & Genetics
+
+- [CrossCalc](https://crosscalc.com/) – Interactive dihybrid cross calculator: pick two parents' genotypes and watch the gametes, 4x4 Punnett square and genotype and phenotype ratios update
+>>>>>>> up/main
 
 ## Web Development
 
@@ -85,11 +94,17 @@
 - [Machine Learning 101](https://machinelearning101.com) – Free browser-based platform for learning ML algorithms by adjusting parameters and watching training run live
 - [Neuron Lab](https://aaryanbindage.github.io/Neuron-Lab/) – Beginner introduction to neural networks where you tweak weights, biases and activations and watch the math update live
 
+## Health & Medicine
+
+- [Health Vietnam Clinical Tools & Quizzes](https://healthvietnam.com/en/tools) – 60 browser-private interactive clinical calculators, lab unit converters, and 52 evidence-based health quizzes with public methodology guides across 8 live languages; free educational reference with no account required.
+
 ## Other Great Resources
 
 - [formulastreak](https://formulastreak.com/learn) – Excel and Google Sheets formula lessons in a live spreadsheet in the browser, where you build each formula and every step is checked; first 9 lessons free with no account, later lessons paid.
+- [itwalks servo calculator](https://abdumutalipabay0.github.io/itwalks/lab.html) – Interactive robotics simulation in the browser: pick a walking robot and up to four hobby servos, see which ones are too weak to hold it up, watch the others learn to walk, then race them on good and bad floors (no sign-up required)
 - [Pure Cube](https://rubik33.xyz) – Free interactive 3D tutorial that teaches the whole 3x3 cube with only 4 formulas, in 5 languages, plus solver, timer and patterns tools.
 - [SheetTutor](https://sheettutor.top/) – Free Excel formula practice with editable spreadsheets, answer checks and downloadable workbooks; no account required.
+- [Sidechair Learn](https://sidechair.io/) – Free learning guides across 40 subjects, most with a 3D model you can turn and explore.
 - [soclever](https://soclever.io/) – AI tutor that turns any topic into a short course with five-minute lessons, practice questions, comics and podcast versions; freemium.
 - [SolidCraft CAD](https://solidcraftcad.com/solidcraft-tutorial) – Beginner 3D CAD tutorial with the open-source SolidCraft web app embedded in the page, so you sketch, extrude and export an STL as you read; no account required.
 - [Wizard Zines](https://wizardzines.com/) – Excellent illustrated zines (many interactive concepts)
