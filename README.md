@@ -49,6 +49,7 @@
 - [AI University](https://b1n9ui.github.io/ai-university/en/) – Free, AI-authored open mathematics textbooks with adjustable diagrams, rotatable 3D figures, worked examples and solved exercises, in English and Chinese.
 - [Math is Fun](https://www.mathsisfun.com/) – Clear interactive math explanations
 - [Seeing Theory](https://seeing-theory.brown.edu/) – Visual introduction to probability and statistics
+- [Simpson’s paradox](https://quicksummit.net/simpsons-paradox) – Shift traffic between two devices and watch two live charts show why the combined click rate can fall as both groups improve.
 - [Immersive Math](https://immersivemath.com/) – Interactive linear algebra
 - [AlgoViz](https://www.algoviz.xyz/) – Algorithm visualizations
 - [3D Solar System Simulator](https://www.3dsolarsystem.net/) – Interactive 3D solar system you can orbit, with compressed and true-scale views and first-person trips to the Moon and Mars
