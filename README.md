@@ -64,6 +64,7 @@
 - [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) – Free interactive bridge-building physics simulation in the browser with timber, rope, iron and steel, live stress colours, slow-motion break replay, 60 railway levels, a sandbox and a level editor (no sign-up required)
 - [OpenFlux](https://openflux.eu/learn/power-flow-fundamentals) – Free, open-source course on how electricity networks work, with phasors that follow sliders, networks you load until the voltage collapses, and practice problems with new numbers every time
 - [How Cars Work, in 3D](https://ocsaly.com/how-it-works/) – Free interactive 3D models of engine, gearbox, brake and sensor parts that you can rotate, slow down, adjust with sliders and switch into common faults; no account required
+- [高斯课堂（ai-teacher.me）](https://ai-teacher.me/) – Interactive one-on-one AI tutoring for junior-high geometry, with step-by-step board explanations and dynamic figures.
 
 ## Biology & Genetics
 
