@@ -107,6 +107,7 @@
 - [soclever](https://soclever.io/) – AI tutor that turns any topic into a short course with five-minute lessons, practice questions, comics and podcast versions; freemium.
 - [SolidCraft CAD](https://solidcraftcad.com/solidcraft-tutorial) – Beginner 3D CAD tutorial with the open-source SolidCraft web app embedded in the page, so you sketch, extrude and export an STL as you read; no account required.
 - [Wizard Zines](https://wizardzines.com/) – Excellent illustrated zines (many interactive concepts)
+- [BotsTest AI Lab](https://ai.botstest.com/) – Free interactive browser 3D robotics and control-engineering lab with 74 robot models, 41 tiered tasks, and real-time PID/LQR/MPC/ADRC tuning.
 
 ---
 
