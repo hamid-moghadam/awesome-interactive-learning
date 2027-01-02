@@ -65,6 +65,8 @@
 - [OpenFlux](https://openflux.eu/learn/power-flow-fundamentals) – Free, open-source course on how electricity networks work, with phasors that follow sliders, networks you load until the voltage collapses, and practice problems with new numbers every time
 - [How Cars Work, in 3D](https://ocsaly.com/how-it-works/) – Free interactive 3D models of engine, gearbox, brake and sensor parts that you can rotate, slow down, adjust with sliders and switch into common faults; no account required
 
+- [Pascal to Bar Converter](https://pascaltobar.online/) – Interactive pressure calculator converting Pascal to bar exactly, with related unit equivalents
+
 ## Biology & Genetics
 
 - [CrossCalc](https://crosscalc.com/) – Interactive dihybrid cross calculator: pick two parents' genotypes and watch the gametes, 4x4 Punnett square and genotype and phenotype ratios update
