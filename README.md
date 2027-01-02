@@ -47,6 +47,7 @@
 ## Mathematics & Visualizations
 
 - [AI University](https://b1n9ui.github.io/ai-university/en/) – Free, AI-authored open mathematics textbooks with adjustable diagrams, rotatable 3D figures, worked examples and solved exercises, in English and Chinese.
+- [Interactive PSI to Bar Pressure Converter](https://psitobar.online/) – Free interactive converter for learning pressure units, with NIST constants, gauge/absolute modes and a printable chart; no sign-up. (Disclosure: made by Sarim, its owner.)
 - [Math is Fun](https://www.mathsisfun.com/) – Clear interactive math explanations
 - [Seeing Theory](https://seeing-theory.brown.edu/) – Visual introduction to probability and statistics
 - [Simpson’s paradox](https://quicksummit.net/simpsons-paradox) – Shift traffic between two devices and watch two live charts show why the combined click rate can fall as both groups improve.
