@@ -74,6 +74,7 @@
 - [Frontend Mentor](https://www.frontendmentor.io/) – Real-world frontend challenges
 - [CSS Grid Garden](https://cssgridgarden.com/) – Learn CSS Grid by growing a garden
 - [CryptoZombies](https://cryptozombies.io/) – Learn Solidity + frontend by building a game
+- [DSH Explore](https://dshapp.ai/templates?lang=en#gears) – Inspect a working 3D watch, then build and test a pair of draggable SVG gears with a coding assistant
 
 ## Security, CTF & Cryptography
 
